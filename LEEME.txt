@@ -1,0 +1,11 @@
+Creo que está todo en su sitio aunque el orden del contenido de index.html no lo tenía
+claro. Los encabezamientos y secciones deberían estar bien de todas formas, igual falta 
+algún parrafo de contenidos.md que no estaba especificado por las pautas de la
+práctica guiada.
+
+No tenía claro si el "pie" era solo para index.html o para donde así que ante la duda 
+se lo he puesto igual a todas las páginas
+
+class="cabecera-hero" ha sido situada en el primer <h1> de la cabecera de index.html para
+preservar la imagen de la portada manteniendo class="cabecera-sitio" en <header> sin 
+que tenga conflicto.

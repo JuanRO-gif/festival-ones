@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Contacto · Festival ONES</title>
+        <meta name="description" content="Formulario de contacto del Festival ONES.">
+        <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+        <link rel="stylesheet" href="css/estilo.css">
+    </head>
+    <body>
+
+        <a class="salto" href="#contenido">Saltar al contenido</a>
+
+        <div class="contenedor">
+            <header class="cabecera-sitio">
+                    
+                <h1>Contacto del Festival ONES</h1>
+
+                <nav>
+                    <ul>
+                        <li><a href="index.html"><img src="img/logo-ones.svg" alt="Festival ONES · Inicio" width="320" height="84"></a></li>
+                        <li><a href="artistas.html">Artistas</a></li>
+                        <li><a href="horarios.html">Horarios</a></li>
+                        <li><a href="entradas.html">Entradas</a></li>
+                        <li><a href="galeria.html">Galería</a></li>
+                        <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+                        <li><a href="propuestas.html">Propuestas</a></li>
+                    </ul>
+                </nav>
+
+            </header>
+
+            <main id="contenido">
+
+                <section>
+                    <h2>Datos de contacto</h2>
+                    <p><a href="mailto:hola@festivalones.example">hola@festivalones.example</a></p>
+                    <p><a href="tel:+34900123456">900 123 456</a></p>
+                </section>
+
+                <section>
+                    <h2>Como llegar</h2>
+
+                    <img src="img/mapa-recinto.svg"
+                    alt="Mapa del recinto del festival"
+                    width="640" height="420">
+
+                    <h3>En autobús</h3>
+                    <p>La línea 22 para en Cap de l'Horta cada veinte minutos. El festival fleta un servicio especial de vuelta a las 02:00, 03:00 y 04:00 desde el acceso norte hasta la estación de autobuses.</p>
+
+                    <h3>En tranvía</h3>
+                    <p>Línea L4, parada Almadraba. Desde allí hay diez minutos a pie hasta el acceso sur. Las noches del festival el servicio se amplía hasta las 03:30.</p>
+
+                    <h3>En bicicleta</h3>
+                    <p>Hay un aparcabicis vigilado y gratuito junto al acceso norte, con capacidad para doscientas bicicletas. Abre a las 17:00 y cierra media hora después del último concierto.</p>
+
+                    <h3>En coche</h3>
+                    <p>No hay aparcamiento en el recinto. El más cercano está en el polideportivo, a 1,2 km, y cuesta 5 € por día. Te recomendamos que no vengas en coche: la carretera de la costa se colapsa a partir de las 19:00.</p>
+            
+
+                </section>
+
+                <section>
+                    <h2>Preguntas frecuentes</h2>
+                        <details>
+                            <summary>¿Puedo entrar y salir del recinto?</summary>
+                            <p>Sí, pero solo por el acceso sur y solo hasta las 00:30. Te sellarán la mano al salir.</p>
+                        </details>
+                        <details>
+                            <summary>¿Se puede pagar en efectivo?</summary>
+                            <p>No. Dentro del recinto todo se paga con tarjeta o con la pulsera recargable, que puedes cargar en los puntos de recarga o desde la web.</p>
+                        </details>
+                        <details>
+                            <summary>¿Puedo llevar comida?</summary>
+                            <p>Puedes llevar fruta y bocadillos para consumo propio. No se permite entrar con bebidas, latas ni envases de cristal.</p>
+                        </details>
+                        <details>
+                            <summary>¿Y si llueve?</summary>
+                            <p>El festival se celebra igualmente. Solo se suspende un concierto si hay aviso naranja de la AEMET. Los dos escenarios principales están cubiertos.</p>
+                        </details>
+                        <details>
+                            <summary>¿Hay consigna?</summary>
+                            <p>Sí, junto al punto de encuentro. Cuesta 4 € por jornada y cierra una hora después del último concierto.</p>
+                        </details>
+                        <details>
+                            <summary>Se me ha perdido algo, ¿dónde pregunto?</summary>
+                            <p>En el punto de encuentro durante el festival, y después en hola@festivalones.example.</p>
+                        </details>
+
+                </section>
+
+                <section>
+                    <h2>Formulario de contacto</h2>
+
+                    <form action="#" method="post">
+                        <fieldset>
+                            <legend>Tus datos</legend>
+                            <p>
+                                <label for="nombre">Nombre y apellidos (obligatorio)</label>
+                                <input type="text" id="nombre" name="nombre"
+                                required maxlength="80" autocomplete="name">
+                            </p>
+                            <p>
+                                <label for="correo">Correo electrónico (obligatorio)</label>
+                                <input type="email" id="correo" name="correo"
+                                required autocomplete="email">
+                            </p>
+                            <p>
+                                <label for="telefono">Teléfono (opcional)</label>
+                                <input type="tel" id="telefono" name="telefono">
+                            </p>
+                        </fieldset>
+                        <fieldset>
+                            <legend>Tu consulta</legend>
+                            <p>
+                                <label for="motivo">Motivo de la consulta</label>
+                                <select id="motivo" name="motivo">
+                                    <option value="">Elige una opción</option>
+                                    <option value="entradas">Entradas</option>
+                                    <option value="prensa">Prensa</option>
+                                    <option value="propuesta">Propuesta artística</option>
+                                    <option value="accesibilidad">Accesibilidad</option>
+                                    <option value="accesibilidad">Objetos perdidos</option>
+                                    <option value="accesibilidad">Otros</option>
+                                </select>
+                            </p>
+                            <p>
+                                <label for="mensaje">Mensaje (obligatorio, máximo 500 caracteres)</label>
+                                <textarea id="mensaje" name="mensaje" rows="6"
+                                required maxlength="500"></textarea>
+                            </p>
+                            <p>
+                                <label for="dia">Día preferido para que te contesten (opcional)</label>
+                                <input type="date" id="dia" name="dia">
+                            </p>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Privacidad y publicidad</legend>
+                            <p>
+                                <input type="checkbox" id="privacidad" name="privacidad" value="si" required>
+                                <label for="privacidad">He leído y acepto la política de privacidad (obligatorio)</label>
+                            </p>
+                            <p>
+                                <input type="checkbox" id="boletin" name="boletin" value="si">
+                                <label for="boletin">Quiero recibir el boletín</label>
+                            </p>
+                        </fieldset>
+
+                        <button type="submit">Enviar la consulta</button>
+                    </form>
+                </section>
+
+            </main>
+
+            <footer class="pie-sitio">
+
+
+                <p>Festival ONES · Asociación Cultural Mar de Fondo · G-00000000 Playa de la Almadraba, Cap de l'Horta.</p>
+                <p><a href="mailto:hola@festivalones.example">hola@festivalones.example</a></p>
+                <p><a href="tel:+34900123456">900 123 456</a></p>
+
+                <ul class="pie-legal">
+                    <li><a href="aviso-legal.html">Aviso legal</a></li>
+                    <li><a href="politica-de-privacidad.html">Política de privacidad</a></li>
+                    <li><a href="politica-de-cookies.html">Política de cookies</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+
+                <p>Organiza la Asociación Cultural Mar de Fondo con el apoyo del Ayuntamiento y la Diputación.</p>
+
+            </footer>
+        </div>
+    </body>
+</html>

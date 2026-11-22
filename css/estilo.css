@@ -1,0 +1,413 @@
+/* =========================================
+Festival ONES — Hoja de estilos
+========================================= */
+/* ---- 1. Reinicio ---- */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+img, picture, svg, video {
+    display: block;
+    max-width: 100%;
+}
+
+input, button, textarea, select {font: inherit;}
+
+h1, h2, h3, h4, p, figure, blockquote {margin-block: 0;}
+
+/* ---- 2. Variables ---- */
+
+:root {
+    /* Paleta*/
+
+    --azul-noche: #0B1D33;
+    --turquesa: #17A2A0;
+    --turquesa-oscuro: #0E7C7B;
+    --coral: #FF6B4A;
+    --arena: #F4E4C9;
+    --blanco: #FAF7F2;
+
+    /*Uso */
+
+    --color-texto: var(--azul-noche);
+    --color-fondo: var(--blanco);
+    --color-enlace: var(--turquesa-oscuro);
+    --color-acento: var(--coral);
+    --color-superficie: var(--arena);
+
+    /*Escala de espaciado */
+
+    --esp-xs: 0.5rem;
+    --esp-s: 1rem;
+    --esp-m: 1.5rem;
+    --esp-l: 3rem;
+    --esp-xl: 5rem;
+
+    /*Ancho máximo de lectura */
+
+    --ancho-texto: 70ch;
+    --ancho-max: 75rem;
+
+    /*Familias de texto */
+
+    --fuente-titulos: Georgia, "Times New Roman", serif;
+    --fuente-texto: system-ui, -apple-system, "SegoeUI", Roboto, sans-serif;
+
+    /*Escala tamaño texto */
+
+    --texto-s: 0.875rem;
+    --texto-m: 1rem;
+    --texto-l: 1.25rem;
+    --texto-xl: 1.563rem;
+    --texto-2xl: 1.953rem;
+    --texto-3xl: 2.441rem;
+
+    /*Escala interlineado */
+
+    --interlineado-texto: 1.6;
+    --interlineado-titulo: 1.2;
+
+}
+
+/* ---- 3. Estilos base ---- */
+
+body {
+    font-family: var(--fuente-texto);
+    font-size: var(--texto-m);
+    line-height: var(--interlineado-texto);
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+}
+
+h1, h2, h3 {
+    font-family: var(--fuente-titulos);
+    line-height: var(--interlineado-titulo);
+    text-wrap: balance;
+}
+
+h1 { font-size: clamp(var(--texto-2xl), 5vw, var(--texto-3xl)); }
+h2 { font-size: var(--texto-xl); }
+h3 { font-size: var(--texto-l); }
+
+
+a {
+    color: var(--color-enlace);
+    text-underline-offset: 0.2em;
+}
+
+a:hover {
+    text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+    outline: 3px solid var(--color-acento);
+    outline-offset: 2px;
+    border-radius: 2px;
+}
+
+main {
+    max-width: var(--ancho-texto);
+    margin-inline: auto;
+    padding-inline: var(--esp-s);
+}
+
+small, .pie-legal {
+    font-size: var(--texto-s);
+}
+
+/* ---- 4. Composición ---- */
+
+.contenedor {
+    max-width: var(--ancho-max);
+    margin-inline: auto;
+    padding-inline: var(--esp-s);
+}
+
+main > * + *, section > * + * {
+    margin-block-start: var(--esp-s);
+}
+
+section {
+    margin-block-start: var(--esp-l);
+}
+
+/* ---- 5. Componentes ---- */
+
+.aviso {
+    color: var(--color-acento);
+    font-weight: bold;
+}
+
+.tarjeta-artista {
+    color: var(--color-acento);
+    font-weight: bold;
+    padding: var(--esp-m);
+    background-color: var(--blanco);
+    border: 1px solid rgb(11 29 51 / 12%);
+    border-radius: 10px;
+}
+
+.tarjeta-artista img {
+    width: 100%;
+    height:auto;
+    border-radius: 6px;
+}
+
+.tarjeta-artista h3 {
+    margin-block-start: var(--esp-s);
+}
+
+.pie-legal {
+    color: var(--color-acento);
+    font-weight: bold;
+
+}
+
+.cabecera-hero {
+    background-image:
+        linear-gradient(rgb(11 29 51 / 55%), rgb(11 29 51 / 75%)),
+        url("../img/cabecera-1600.jpg");
+    background-size: cover;
+    background-position: center;
+    color: var(--blanco);
+    min-height: 55vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 55vh;
+    padding: var(--esp-l) var(--esp-s);
+}
+
+/*Header*/
+
+.cabecera-sitio {
+    background-color: var(--azul-noche);
+    color: var(--blanco);
+    padding-block: var(--esp-s);
+}
+
+.cabecera-sitio a {
+    color: var(--blanco);
+}
+
+.cabecera-sitio nav ul {
+    display: flex;
+    gap: var(--esp-m);
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+}
+
+.cabecera-sitio .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--esp-m);
+    flex-wrap: wrap;
+}
+
+.cabecera-sitio img {
+    flex-shrink: 0;
+    width: 200px;
+    height: auto;
+}
+
+/*Footer*/
+
+.pie-sitio {
+    margin-block-start: var(--esp-xl);
+    padding-block: var(--esp-l);
+    background-color: var(--azul-noche);
+    color: var(--blanco);
+}
+
+.pie-sitio a {
+    color: var(--arena);
+}
+
+.pie-sitio .contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: var(--esp-m);
+}
+
+.pie-legal {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--esp-s);
+    list-style: none;
+    padding: 0;
+}
+
+/*Tablas*/
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    padding: var(--esp-xs) var(--esp-s);
+    border-bottom: 1px solid rgb(11 29 51 / 15%);
+    text-align: left;
+}
+
+thead th {
+    background-color: var(--color-superficie);
+}
+
+caption {
+    padding-block-end: var(--esp-xs);
+    font-weight: bold;
+    text-align: left;
+}
+
+form p {
+    margin-block: var(--esp-s);
+}
+
+label {
+    display: block;
+    margin-block-end: 0.25rem;
+    font-weight: 600;
+}
+
+input, textarea, select {
+    width: 100%;
+    max-width: 30rem;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid rgb(11 29 51 / 30%);
+    border-radius: 6px;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    width: auto;
+}
+
+button {
+    padding: 0.75rem 1.5rem;
+    background-color: var(--color-acento);
+    color: var(--azul-noche);
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/*Menu de navegación*/
+
+nav a[aria-current="page"] {
+    font-weight: bold;
+    border-bottom: 2px solid var(--color-acento);
+}
+
+/*filas alternas y última fila*/
+
+tbody tr:nth-child(even) {
+    background-color: rgb(11 29 51 / 4%);
+}
+
+tbody tr:last-child td,
+tbody tr:last-child th {
+    border-bottom: none;
+}
+
+/*Enlaces externos icono, descargas*/
+
+a[href^="http"]::after {
+    content: " ↗";
+    font-size: 0.8em;
+}
+
+a[href$=".pdf"]::after {
+    content: " (PDF)";
+    font-size: 0.875em;
+}
+
+/*Validación visual de formulario*/
+
+input:invalid:not(:placeholder-shown),
+textarea:invalid:not(:placeholder-shown) {
+    border-color: #C0392B;
+}
+
+input:focus:invalid {
+    outline-color: #C0392B;
+}
+
+/*Rejilla artistas*/
+
+.rejilla-artistas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--esp-m);
+}
+
+.tarjeta-artista {
+    flex: 1 1 260px;
+    display: flex;
+    flex-direction: column;
+}
+
+.tarjeta-artista .horario {
+    margin-block-start: auto;
+}
+
+/* Reclamos */
+
+.reclamos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--esp-l);
+}
+
+.reclamos > * {
+    flex: 1 1 240px;
+}
+
+/*Varios*/
+
+::selection {
+    background-color: var(--color-acento);
+    color: var(--azul-noche);
+}
+
+li::marker {
+    color: var(--color-acento);
+}
+
+.tarjeta-artista:hover {
+    border-color: var(--color-acento);
+}
+
+/* ---- 6. Utilidades ---- */
+
+.salto {
+position: absolute;
+top: -100px;
+left: 0;
+padding: 0.75rem 1rem;
+background: var(--color-texto);
+color: var(--color-fondo);
+z-index: 100;
+}
+.salto:focus {
+top: 0;
+}
+
+.tabla-scroll {
+overflow-x: auto;
+}

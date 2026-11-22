@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Propuestas · Festival ONES</title>
+        <meta name="description" content="Formulario de propuestas para el Festival ONES.">
+        <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+        <link rel="stylesheet" href="css/estilo.css">
+    </head>
+    <body>
+        <a class="salto" href="#contenido">Saltar al contenido</a>
+
+        <div class="contenedor">
+            <header class="cabecera-sitio">
+                    
+                <h1>Formulario de propuestas para el Festival ONES</h1>
+
+                <nav>
+                    <ul>
+                        <li><a href="index.html"><img src="img/logo-ones.svg" alt="Festival ONES · Inicio" width="320" height="84"></a></li>
+                        <li><a href="artistas.html">Artistas</a></li>
+                        <li><a href="horarios.html">Horarios</a></li>
+                        <li><a href="entradas.html">Entradas</a></li>
+                        <li><a href="galeria.html">Galería</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                        <li><a href="propuestas.html" aria-current="page">Propuestas</a></li>
+                    </ul>
+                </nav>
+
+            </header>
+
+            <main id="contenido">
+                <section>
+                    <h2>Formulario de contacto</h2>
+
+                    <form action="#" method="post">
+                        <fieldset>
+                            <legend>Tus datos</legend>
+                            <p>
+                                <label for="nombre">Nombre del grupo o artista (obligatorio)</label>
+                                <input type="text" id="nombre" name="nombre"
+                                required maxlength="80" autocomplete="name">
+                            </p>
+                            <p>
+                                <label for="contacto">Persona de contacto (obligatorio)</label>
+                                <input type="text" id="contacto" name="contacto"
+                                required maxlength="80" autocomplete="name">
+                            </p>
+                            <p>
+                                <label for="correo">Correo electrónico (obligatorio)</label>
+                                <input type="email" id="correo" name="correo"
+                                required autocomplete="email">
+                            </p>
+                            <p>
+                                <label for="poblacion">Población (obligatorio)</label>
+                                <input type="text" id="poblacion" name="poblacion"
+                                required maxlength="80" list="poblaciones">
+                                <datalist id="poblaciones">
+                                    <option value="Alicante">
+                                    <option value="Elche">
+                                    <option value="Xàbia">
+                                </datalist>
+                            </p>
+                        </fieldset>
+                        <fieldset>
+                            <legend>Datos del grupo</legend>
+                            <p>
+                                <label for="integrantes">Número de integrantes (número, entre 1 y 20)</label>
+                                <input type="number" id="integrantes" name="integrantes" min="1" max="20">
+                            </p>
+                            <p>
+                                <label for="estilo">Estilo</label>
+                                <select id="estilo" name="estilo">
+                                    <option value="">Elige una opción</option>
+                                    <option value="folk">Folk</option>
+                                    <option value="canción de autor">Canción de autor</option>
+                                    <option value="flamenco">Flamenco</option>
+                                    <option value="electrónica">Electrónica</option>
+                                    <option value="jazz">Jazz</option>
+                                    <option value="rock">Rock</option>
+                                    <option value="otros">Otros</option>
+                                </select>
+                            </p>
+                            <p>
+                                <label for="enlace">Enlace a una grabación (obligatorio, tipo URL) </label>
+                                <input type="url" id="enlace" name="enlace" required maxlength="80">
+                            </p>
+                            
+                            <fieldset>
+                                <legend>¿Habéis tocado antes en ONES?</legend>
+                                <input type="radio" id="antes-si" name="antes" value="si">
+                                <label for="antes-si">Sí</label>
+                                <input type="radio" id="antes-no" name="antes" value="no">
+                                <label for="antes-no">No</label>
+                            </fieldset>
+                            
+                        </fieldset>
+                        <fieldset>
+                            <legend>Propuesta</legend>
+                            <p>
+                                <label for="presentacion">Presentación (máximo 800 caracteres)</label>
+                                <textarea id="presentacion" name="presentacion" rows="6" maxlength="800"></textarea>
+                            </p>
+
+                            <p>
+                                <input type="checkbox" id="bases" name="bases" value="si" required>
+                                <label for="bases">Casilla obligatoria de aceptación de las bases</label>
+                            </p>
+
+                        </fieldset>
+
+                        <button type="submit">Enviar la consulta</button>
+                    </form>
+                </section>
+            </main>
+
+            <footer class="pie-sitio">
+
+
+                <p>Festival ONES · Asociación Cultural Mar de Fondo · G-00000000 Playa de la Almadraba, Cap de l'Horta.</p>
+                <p><a href="mailto:hola@festivalones.example">hola@festivalones.example</a></p>
+                <p><a href="tel:+34900123456">900 123 456</a></p>
+
+                <ul class="pie-legal">
+                    <li><a href="aviso-legal.html">Aviso legal</a></li>
+                    <li><a href="politica-de-privacidad.html">Política de privacidad</a></li>
+                    <li><a href="politica-de-cookies.html">Política de cookies</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+
+                <p>Organiza la Asociación Cultural Mar de Fondo con el apoyo del Ayuntamiento y la Diputación.</p>
+
+            </footer>
+        </div>
+    </body>
+</html>
