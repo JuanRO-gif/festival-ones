@@ -35,3 +35,7 @@ https://juanro-gif.github.io/festival-ones/
 
 He tenido que hacer el repositorio público pero creo que nadie de clase sabe de mi cuenta 
 en GitHub.
+
+Ahora hay video en Galeria. Por ver como funcionaba.
+
+Movimiento reducido y modo oscuro ahora funcionan.
