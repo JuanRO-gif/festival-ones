@@ -16,16 +16,19 @@
             <header class="cabecera-sitio">
                 <h1>Tipos de entradas del Festival ONES</h1>
 
-                <nav>
-                    <ul>
-                        <li><a href="index.html"><img src="img/logo-ones.svg" alt="Festival ONES · Inicio" width="320" height="84"></a></li>
-                        <li><a href="artistas.html">Artistas</a></li>
-                        <li><a href="horarios.html">Horarios</a></li>
-                        <li><a href="entradas.html" aria-current="page">Entradas</a></li>
-                        <li><a href="galeria.html">Galería</a></li>
-                        <li><a href="contacto.html">Contacto</a></li>
-                        <li><a href="propuestas.html">Propuestas</a></li>
-                    </ul>
+                <nav aria-label="Principal">
+                    <details class="menu-movil">
+                        <summary>Menú</summary>
+                        <ul>
+                            <li><a href="index.html"><img src="img/logo-ones.svg" alt="Festival ONES · Inicio" width="320" height="84"></a></li>
+                            <li><a href="artistas.html">Artistas</a></li>
+                            <li><a href="horarios.html">Horarios</a></li>
+                            <li><a href="entradas.html" aria-current="page">Entradas</a></li>
+                            <li><a href="galeria.html">Galería</a></li>
+                            <li><a href="contacto.html">Contacto</a></li>
+                            <li><a href="propuestas.html">Propuestas</a></li>
+                        </ul>
+                    </details>
                 </nav>
 
             </header>
@@ -45,81 +48,84 @@
                         <li><a href="#acompanante-pmr">Acompañante PMR</a></li>
                     </ul>
 
-                    <div class="tabla-scroll">
-                        <table>
-                            <caption>Precios de las entradas</caption>
-                            <thead>
-                                <tr>
-                                    <th scope="col">Tipo</th>
-                                    <th scope="col">Precio</th>
-                                    <th scope="col">Incluye</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <th scope="row" id="abono-3-dias">Abono 3 días</th>
-                                    <td>78 €</td>
-                                    <td>Acceso los tres días, vaso reutilizable y programa impreso</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row" id="abono-reducido">Abono 3 días reducido</th>
-                                    <td>58 €</td>
-                                    <td>Lo mismo. Para menores de 26 años, personas desempleadas y mayores de 65</td>
-                                </tr>
-                                <tr class="aviso">
-                                    <th scope="row" id="entrada-viernes">Entrada día · viernes</th>
-                                    <td><s>35 €</s></td>
-                                    <td>Acceso el <time datetime="2026-07-17">viernes 17</time> (AGOTADA)</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row" id="entrada-sabado">Entrada día · sábado</th>
-                                    <td>35 €</td>
-                                    <td>Acceso el <time datetime="2026-07-18">sábado 18</time></td>
-                                </tr>
-                                <tr>
-                                    <th scope="row" id="entrada-domingo">Entrada día · domingo</th>
-                                    <td>30 €</td>
-                                    <td>Acceso el <time datetime="2026-07-19">domingo 19</time></td>
-                                </tr>
-                                <tr>
-                                    <th scope="row" id="acompanante-pmr">Acompañante PMR</th>
-                                    <td>0 €</td>
-                                    <td>Gratuita acreditando la necesidad de acompañamiento</td>
-                                </tr>
-                            </tbody>
-                            <tfoot>
-                                <tr>
-                                    <td colspan="3"><small>Los precios incluyen <abbr title="Impuesto sobre el valor añadido">IVA</abbr>. Se añade un cargo de gestión de 1,50 € por entrada.</small></td>
-                                </tr>
-                            </tfoot>
-                        </table>
+                    <div class="entradas-layout">
+
+                        <div class="tabla-scroll">
+                            <table>
+                                <caption>Precios de las entradas</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Tipo</th>
+                                        <th scope="col">Precio</th>
+                                        <th scope="col">Incluye</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <th scope="row" id="abono-3-dias">Abono 3 días</th>
+                                        <td>78 €</td>
+                                        <td>Acceso los tres días, vaso reutilizable y programa impreso</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" id="abono-reducido">Abono 3 días reducido</th>
+                                        <td>58 €</td>
+                                        <td>Lo mismo. Para menores de 26 años, personas desempleadas y mayores de 65</td>
+                                    </tr>
+                                    <tr class="aviso">
+                                        <th scope="row" id="entrada-viernes">Entrada día · viernes</th>
+                                        <td><s>35 €</s></td>
+                                        <td>Acceso el <time datetime="2026-07-17">viernes 17</time> (AGOTADA)</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" id="entrada-sabado">Entrada día · sábado</th>
+                                        <td>35 €</td>
+                                        <td>Acceso el <time datetime="2026-07-18">sábado 18</time></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" id="entrada-domingo">Entrada día · domingo</th>
+                                        <td>30 €</td>
+                                        <td>Acceso el <time datetime="2026-07-19">domingo 19</time></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" id="acompanante-pmr">Acompañante PMR</th>
+                                        <td>0 €</td>
+                                        <td>Gratuita acreditando la necesidad de acompañamiento</td>
+                                    </tr>
+                                </tbody>
+                                <tfoot>
+                                    <tr>
+                                        <td colspan="3"><small>Los precios incluyen <abbr title="Impuesto sobre el valor añadido">IVA</abbr>. Se añade un cargo de gestión de 1,50 € por entrada.</small></td>
+                                    </tr>
+                                </tfoot>
+                            </table>
+                        </div>
+
+                        <!--<dl>
+                            <dt id="abono-3-dias">Abono 3 días</dt>
+                            <dd>78 €. Acceso los tres días, vaso reutilizable y programa impreso</dd>
+                            <dt id="abono-reducido">Abono 3 días reducido</dt>
+                            <dd>58 €. Lo mismo. Para menores de 26 años, personas desempleadas y mayores de 65</dd>
+                            <dt id="entrada-viernes">Entrada día · viernes</dt>
+                            <dd>35 €. Acceso el <time datetime="2026-07-17">viernes 17</time> (AGOTADA)</dd>
+                            <dt id="entrada-sabado">Entrada día · sábado</dt>
+                            <dd>35 €. Acceso el <time datetime="2026-07-18">sábado 18</time></dd>
+                            <dt id="entrada-domingo">Entrada día · domingo</dt>
+                            <dd>30 €. Acceso el <time datetime="2026-07-19">domingo 19</time></dd>
+                            <dt id="acompanante-pmr">Acompañante PMR</dt>
+                            <dd>0 €. Gratuita acreditando la necesidad de acompañamiento</dd>
+                        </dl>
+
+                        <p><small>Los precios incluyen <abbr title="Impuesto sobre el valor añadido">IVA</abbr>. Se añade un cargo de gestión de 1,50 € por entrada.</small></p>-->
+
+                        <div>
+                            <h2>Condiciones</h2>
+                            <p>Las entradas son nominativas. Hay que presentar el código QR junto con un documento de identidad. No se admiten devoluciones salvo cancelación del festival. En caso de cambio de cartel no se devuelve el importe, siempre que se mantenga al menos el setenta por ciento de la programación anunciada.</p>
+                            <p>Menores de 16 años deben acceder acompañados de una persona adulta responsable. Menores de 12 años entran gratis por el acceso sur.</p>
+                        </div>
                     </div>
-
-                    <!--<dl>
-                        <dt id="abono-3-dias">Abono 3 días</dt>
-                        <dd>78 €. Acceso los tres días, vaso reutilizable y programa impreso</dd>
-                        <dt id="abono-reducido">Abono 3 días reducido</dt>
-                        <dd>58 €. Lo mismo. Para menores de 26 años, personas desempleadas y mayores de 65</dd>
-                        <dt id="entrada-viernes">Entrada día · viernes</dt>
-                        <dd>35 €. Acceso el <time datetime="2026-07-17">viernes 17</time> (AGOTADA)</dd>
-                        <dt id="entrada-sabado">Entrada día · sábado</dt>
-                        <dd>35 €. Acceso el <time datetime="2026-07-18">sábado 18</time></dd>
-                        <dt id="entrada-domingo">Entrada día · domingo</dt>
-                        <dd>30 €. Acceso el <time datetime="2026-07-19">domingo 19</time></dd>
-                        <dt id="acompanante-pmr">Acompañante PMR</dt>
-                        <dd>0 €. Gratuita acreditando la necesidad de acompañamiento</dd>
-                    </dl>
-
-                    <p><small>Los precios incluyen <abbr title="Impuesto sobre el valor añadido">IVA</abbr>. Se añade un cargo de gestión de 1,50 € por entrada.</small></p>-->
-                </section>
-
-                <section>
-
-                    <h2>Condiciones</h2>
-                    <p>Las entradas son nominativas. Hay que presentar el código QR junto con un documento de identidad. No se admiten devoluciones salvo cancelación del festival. En caso de cambio de cartel no se devuelve el importe, siempre que se mantenga al menos el setenta por ciento de la programación anunciada.</p>
-                    <p>Menores de 16 años deben acceder acompañados de una persona adulta responsable. Menores de 12 años entran gratis por el acceso sur.</p>
                 </section>
             
+                <a href="#contenido" class="volver-arriba" aria-label="Volver al principio">↑</a>
             </main>
 
             <footer class="pie-sitio">

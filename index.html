@@ -10,46 +10,43 @@
     </head>
     <body>
         <a class="salto" href="#contenido">Saltar al contenido</a>
-
-        <!--h1 Festival ONES
-            h2 Tres noches, tres escenarios, un mar de fondo
-            h2 Por qué ONES
-                h3 Música con raíz
-                h3 A pie de playa
-                h3 Un festival que cabe en un día
-            h2 Información práctica-->
         
         <div class="contenedor">
 
             <header class="cabecera-sitio">
 
-                <h1  class="cabecera-hero">Festival ONES</h1>
+                <h1>Festival ONES</h1>
 
-                <nav>
-                    <ul>
-                        <li><a href="index.html" aria-current="page"><img src="img/logo-ones.svg" alt="Festival ONES · Inicio" width="320" height="84"></a></li>
-                        <li><a href="artistas.html">Artistas</a></li>
-                        <li><a href="horarios.html">Horarios</a></li>
-                        <li><a href="entradas.html">Entradas</a></li>
-                        <li><a href="galeria.html">Galería</a></li>
-                        <li><a href="contacto.html">Contacto</a></li>
-                        <li><a href="propuestas.html">Propuestas</a></li>
-                    </ul>
+                <nav aria-label="Principal">
+                    <details class="menu-movil">
+                        <summary>Menú</summary>
+                        <ul>
+                            <li><a href="index.html" aria-current="page"><img src="img/logo-ones.svg" alt="Festival ONES · Inicio" width="320" height="84"></a></li>
+                            <li><a href="artistas.html">Artistas</a></li>
+                            <li><a href="horarios.html">Horarios</a></li>
+                            <li><a href="entradas.html">Entradas</a></li>
+                            <li><a href="galeria.html">Galería</a></li>
+                            <li><a href="contacto.html">Contacto</a></li>
+                            <li><a href="propuestas.html">Propuestas</a></li>
+                        </ul>
+                    </details>
                 </nav>
 
-                <img src="img/cabecera-800.jpg"
-                    srcset="img/cabecera-480.jpg 480w,
-                    img/cabecera-800.jpg 800w,
-                    img/cabecera-1200.jpg 1200w,
-                    img/cabecera-1600.jpg 1600w"
-                    sizes="(max-width: 700px) 100vw, 60vw"
-                    alt="Atardecer sobre el escenario principal"
-                    width="1200" height="675">
             </header>
 
             <main id="contenido">
+                <section class="cabecera-hero">
+                    <img src="img/cabecera-800.jpg"
+                        srcset="img/cabecera-480.jpg 480w,
+                        img/cabecera-800.jpg 800w,
+                        img/cabecera-1200.jpg 1200w,
+                        img/cabecera-1600.jpg 1600w"
+                        sizes="(max-width: 700px) 100vw, 60vw"
+                        alt="Atardecer sobre el escenario principal"
+                        width="1200" height="675">
+
+
                 
-                <section>
                     <h2>Tres noches, tres escenarios, un mar de fondo</h2>
                     <p>La séptima edición del Festival ONES vuelve a la playa de la Almadraba del <time datetime="2026-07-17">17</time> al <time datetime="2026-07-19">19 de julio</time>. Dieciocho grupos, tres escenarios frente al mar y un mercado artesano que abre al atardecer. Las entradas de abono salen a la venta el <time datetime="2026-03-03">3 de marzo</time>.</p>
 
@@ -99,6 +96,7 @@
                 <p><a href="https://www.festivalones.example" rel="noopener">Web del ayuntamiento</a></p>
                 
 
+                <a href="#contenido" class="volver-arriba" aria-label="Volver al principio">↑</a>
             </main>
 
             <footer class="pie-sitio">
